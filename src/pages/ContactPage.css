@@ -1,0 +1,107 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .contact-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 2rem;
+  }
+}
+
+.contact-info,
+.contact-form-card {
+  position: relative;
+  padding: 1.25rem 1rem;
+}
+
+@media (min-width: 720px) {
+  .contact-info,
+  .contact-form-card {
+    padding: 1.85rem 2rem;
+  }
+}
+
+.contact-info h2,
+.contact-form-card h2 {
+  font-size: 1.65rem;
+  color: var(--color-maroon);
+  margin-bottom: 0.75rem;
+}
+
+.contact-info__intro {
+  font-size: 0.9rem;
+  color: var(--color-brown-muted);
+  margin-bottom: 1.3rem;
+}
+
+.contact-details {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 0 1.5rem;
+}
+
+.contact-details dt {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-gold-deep);
+}
+
+.contact-details dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  color: var(--color-brown);
+}
+
+.contact-success {
+  padding: 0.95rem 1.05rem;
+  margin-bottom: 1.15rem;
+  border-radius: var(--radius-sm);
+  background: rgba(212, 162, 76, 0.22);
+  border: 1.5px solid var(--color-gold-deep);
+  color: var(--color-brown);
+  font-size: 0.88rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-brown);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid rgba(212, 162, 76, 0.65);
+  background: var(--color-cream);
+  color: var(--color-brown);
+  font-size: 0.9rem;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--color-maroon);
+  box-shadow: 0 0 0 3px rgba(212, 162, 76, 0.22);
+}

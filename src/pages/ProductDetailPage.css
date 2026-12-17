@@ -1,0 +1,230 @@
+.detail-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: var(--color-brown-muted);
+  margin-bottom: 1.5rem;
+}
+
+.detail-breadcrumb a:hover {
+  color: var(--color-maroon);
+  text-decoration: underline;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .detail-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 2.5rem;
+  }
+}
+
+.detail-info {
+  padding: 1.15rem;
+}
+
+@media (min-width: 720px) {
+  .detail-info {
+    padding: 1.85rem 2rem;
+  }
+}
+
+.detail-top-tags {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.detail-category {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
+
+.detail-bengali {
+  background: var(--color-maroon);
+  color: var(--color-gold-bright);
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+}
+
+.detail-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  color: var(--color-maroon);
+  font-weight: 700;
+}
+
+.detail-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-top: 0.65rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(212, 162, 76, 0.35);
+}
+
+.detail-price {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-brown);
+}
+
+.detail-tax-note {
+  font-size: 0.78rem;
+  color: var(--color-brown-muted);
+}
+
+.detail-description {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  color: var(--color-brown-muted);
+}
+
+.detail-specs {
+  margin: 1.25rem 0 0;
+  padding: 0.95rem 1rem;
+  background: var(--color-cream);
+  border: 1px solid rgba(212, 162, 76, 0.38);
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 0.55rem;
+}
+
+.detail-specs > div {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+}
+
+.detail-specs dt {
+  font-weight: 600;
+  color: var(--color-maroon);
+}
+
+.detail-specs dd {
+  margin: 0;
+  color: var(--color-brown);
+}
+
+.detail-size-block {
+  margin-top: 1.35rem;
+}
+
+.detail-size-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin-bottom: 0.55rem;
+}
+
+.detail-size-selected {
+  color: var(--color-maroon);
+}
+
+.detail-size-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.detail-size-btn {
+  min-width: 48px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid rgba(212, 162, 76, 0.65);
+  background: var(--color-cream);
+  color: var(--color-brown);
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all var(--transition-base);
+}
+
+.detail-size-btn:hover:not(:disabled) {
+  border-color: var(--color-maroon);
+}
+
+.detail-size-btn.is-selected {
+  background: var(--gradient-maroon);
+  color: var(--color-cream-light);
+  border-color: var(--color-gold);
+}
+
+.detail-size-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.detail-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.detail-btn-full {
+  width: 100%;
+}
+
+.detail-toast {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(212, 162, 76, 0.22);
+  border: 1px solid var(--color-gold-deep);
+  font-size: 0.84rem;
+  color: var(--color-brown);
+}
+
+.detail-toast a {
+  font-weight: 600;
+  color: var(--color-maroon);
+  text-decoration: underline;
+}
+
+.detail-not-found {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.detail-related {
+  margin-top: 3.5rem;
+}
+
+.detail-related-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+@media (min-width: 520px) {
+  .detail-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .detail-related-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}

@@ -1,0 +1,65 @@
+:root {
+  /* Heritage Colour Palette — Maroon, Cream, Antique Gold, Dark Brown */
+  --color-maroon-deep: #481212;
+  --color-maroon: #5e1a1a;
+  --color-maroon-mid: #7c2222;
+  --color-sindoor: #9c2b2b;
+
+  --color-cream: #f8eedc;
+  --color-cream-light: #fdf7ec;
+  --color-cream-warm: #efe0c4;
+  --color-cream-muted: #e4cfab;
+
+  --color-gold: #d4a24c;
+  --color-gold-bright: #e6bf73;
+  --color-gold-deep: #a67828;
+  --color-gold-wash: rgba(212, 162, 76, 0.22);
+
+  --color-brown: #3a1f14;
+  --color-brown-muted: #664332;
+  --color-brown-soft: #85614e;
+
+  /* Gradients */
+  --gradient-maroon: linear-gradient(135deg, #5e1a1a 0%, #9c2b2b 100%);
+  --gradient-hero: linear-gradient(
+    135deg,
+    #481212 0%,
+    #5e1a1a 38%,
+    #8d2727 72%,
+    #b67b35 100%
+  );
+  --gradient-gold-wash: radial-gradient(
+    circle at 50% 42%,
+    rgba(230, 191, 115, 0.36) 0%,
+    rgba(212, 162, 76, 0.14) 45%,
+    rgba(94, 26, 26, 0) 75%
+  );
+  --gradient-gold-line: linear-gradient(
+    90deg,
+    rgba(212, 162, 76, 0) 0%,
+    #d4a24c 25%,
+    #e6bf73 50%,
+    #d4a24c 75%,
+    rgba(212, 162, 76, 0) 100%
+  );
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-bengali: 'Hind Siliguri', sans-serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: min(1440px, 98vw);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-arch: 180px 180px 14px 14px;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 24px rgba(58, 31, 20, 0.08);
+  --shadow-card: 0 10px 28px rgba(58, 31, 20, 0.1);
+  --shadow-gold: 0 8px 24px rgba(212, 162, 76, 0.24);
+
+  /* Transitions */
+  --transition-base: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

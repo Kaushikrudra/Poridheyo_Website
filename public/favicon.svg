@@ -1,0 +1,107 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="durgaFavBg" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#B85D32" />
+      <stop offset="55%" stop-color="#7C2222" />
+      <stop offset="100%" stop-color="#481212" />
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded Maroon & Gold Box -->
+  <rect
+    x="2"
+    y="2"
+    width="60"
+    height="60"
+    rx="14"
+    fill="url(#durgaFavBg)"
+    stroke="#D4A24C"
+    stroke-width="2.6"
+  />
+
+  <!-- Mukut / Crown Crest -->
+  <path
+    d="M21 17C23 11 27 8.5 32 7C37 8.5 41 11 43 17"
+    stroke="#E6BF73"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M26 15.5L32 9.5L38 15.5"
+    fill="#D4A24C"
+    fill-opacity="0.35"
+    stroke="#E6BF73"
+    stroke-width="1.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="32" cy="6.8" r="1.6" fill="#E6BF73" />
+
+  <!-- Maa Durga Face Silhouette -->
+  <path
+    d="M17.5 24C17.5 16 46.5 16 46.5 24C46.5 37 41.2 49 32 53C22.8 49 17.5 37 17.5 24Z"
+    fill="#FDF7EC"
+    stroke="#D4A24C"
+    stroke-width="1.4"
+  />
+
+  <!-- Third Eye (Trinetra) & Sindoor Bindi -->
+  <path
+    d="M32 19C33.4 20.8 33.4 22.8 32 24.4C30.6 22.8 30.6 20.8 32 19Z"
+    fill="#5E1A1A"
+  />
+  <circle cx="32" cy="26.2" r="2.2" fill="#9C2B2B" />
+
+  <!-- Arched Eyebrows -->
+  <path
+    d="M20.5 29.6Q25.2 26 29.8 29"
+    stroke="#3A1F14"
+    stroke-width="1.75"
+    stroke-linecap="round"
+  />
+  <path
+    d="M34.2 29Q38.8 26 43.5 29.6"
+    stroke="#3A1F14"
+    stroke-width="1.75"
+    stroke-linecap="round"
+  />
+
+  <!-- Two Elongated Lotus Eyes -->
+  <path
+    d="M20.6 33.2Q25.2 29.4 29.6 33.2Q25.2 36.2 20.6 33.2Z"
+    fill="#FFFFFF"
+    stroke="#3A1F14"
+    stroke-width="1.45"
+    stroke-linejoin="round"
+  />
+  <circle cx="25.2" cy="33.1" r="1.9" fill="#3A1F14" />
+
+  <path
+    d="M34.4 33.2Q38.8 29.4 43.4 33.2Q38.8 36.2 34.4 33.2Z"
+    fill="#FFFFFF"
+    stroke="#3A1F14"
+    stroke-width="1.45"
+    stroke-linejoin="round"
+  />
+  <circle cx="38.8" cy="33.1" r="1.9" fill="#3A1F14" />
+
+  <!-- Delicate Nose & Gold Nath -->
+  <path
+    d="M32 33.2L31 39.8Q32 41 33.5 39.8"
+    stroke="#664332"
+    stroke-width="1.25"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="35.8" cy="39.8" r="2.2" stroke="#D4A24C" stroke-width="1.3" />
+
+  <!-- Serene Sindoor Lips -->
+  <path
+    d="M27.6 44.5Q30 43 32 44.1Q34 43 36.4 44.5Q32 47.4 27.6 44.5Z"
+    fill="#9C2B2B"
+  />
+
+  <!-- Gold Ear Ornaments -->
+  <circle cx="16.2" cy="36" r="1.8" fill="#D4A24C" />
+  <circle cx="47.8" cy="36" r="1.8" fill="#D4A24C" />
+</svg>
